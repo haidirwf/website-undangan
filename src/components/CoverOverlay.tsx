@@ -72,9 +72,9 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
       </div>
 
       {/* Center Content: Gunungan Wayang & Titles */}
-      <div className="my-auto py-2 sm:py-4 flex flex-col items-center z-10 w-full shrink-0">
-        <div className="mb-2 sm:mb-4">
-          <GununganWayang className="w-20 h-28 sm:w-28 sm:h-40 filter drop-shadow-md" />
+      <div className="my-auto py-1 sm:py-4 flex flex-col items-center z-10 w-full shrink-0">
+        <div className="mb-1.5 sm:mb-4">
+          <GununganWayang className="w-20 h-24 sm:w-28 sm:h-40 filter drop-shadow-md" />
         </div>
 
         <h1 className="font-serif text-2xl font-bold text-[#4A2E1B] tracking-wide leading-tight px-2">
@@ -89,7 +89,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
           Bidan Hj Siti Rochma
         </p>
 
-        <JasmineDivider className="my-3" />
+        <JasmineDivider className="my-2 sm:my-3" />
 
         {/* Box Nama Tamu Dinamis */}
         <div className="w-full max-w-[310px] bg-[#FAF6F0]/90 border border-[#B08968]/50 rounded-xl p-3 sm:p-4 shadow-sm mt-1.5 sm:mt-2">
@@ -106,7 +106,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
       </div>
 
       {/* Bottom Button */}
-      <div className="mt-3 mb-2 sm:mb-6 z-10 w-full max-w-[280px] shrink-0">
+      <div className="mt-2 mb-12 sm:mb-8 z-10 w-full max-w-[280px] shrink-0">
         <button
           onClick={handleOpenInvitation}
           className="group relative w-full flex items-center justify-center gap-2.5 bg-[#4A2E1B] hover:bg-[#351F11] text-[#F5EFE6] px-6 py-3.5 rounded-full font-serif text-sm font-semibold tracking-wider shadow-lg shadow-[#4A2E1B]/30 hover:shadow-xl transition-all duration-300 active:scale-95 border border-[#D4AF37]/50"
