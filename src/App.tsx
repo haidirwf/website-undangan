@@ -54,7 +54,7 @@ export const App: React.FC = () => {
 
   return (
     // Outer Desktop Background (Dark Brown solid with subtle traditional batik ambient)
-    <div className={`min-h-screen w-full bg-[#1A0F08] flex justify-center items-center py-0 sm:py-6 relative ${isCoverOpen ? 'h-screen overflow-hidden' : 'overflow-x-hidden'}`}>
+    <div className={`min-h-dvh w-full bg-[#1A0F08] flex justify-center items-center py-0 sm:py-6 relative ${isCoverOpen ? 'h-dvh overflow-hidden' : 'overflow-x-hidden'}`}>
       {/* Subtle outer decorative pattern for desktop */}
       <div
         className="fixed inset-0 opacity-[0.06] pointer-events-none"
@@ -67,7 +67,7 @@ export const App: React.FC = () => {
 
       {/* Fixed Mobile Portrait Container: max-width: 430px; dikunci dari scroll sebelum tombol dibuka */}
       <main className={`w-full max-w-[430px] bg-[#F5EFE6] text-[#2C1A0E] shadow-2xl relative border-x border-[#4A2E1B]/40 ${
-        isCoverOpen ? 'h-screen overflow-hidden' : 'min-h-screen overflow-x-hidden'
+        isCoverOpen ? 'h-dvh overflow-hidden' : 'min-h-dvh overflow-x-hidden'
       }`}>
         {/* Cover Pembuka (Overlay 100vh) */}
         <CoverOverlay

@@ -37,7 +37,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
 
   // Konten asli cover undangan (bersih tanpa desain/ornamen pintu buatan)
   const renderCoverContent = () => (
-    <div className="relative w-full h-full min-h-screen bg-[#F5EFE6] flex flex-col justify-between items-center text-center p-6 border-x border-[#B08968]/30 overflow-hidden select-none">
+    <div className="relative w-full h-full bg-[#F5EFE6] flex flex-col justify-between items-center text-center px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:p-6 border-x border-[#B08968]/30 overflow-y-auto overflow-x-hidden select-none">
       {/* Background Batik Motif Watermark */}
       <div
         className="absolute inset-0 opacity-[0.04] pointer-events-none"
@@ -62,7 +62,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
       </div>
 
       {/* Top Tagline */}
-      <div className="mt-8 z-10">
+      <div className="mt-2 sm:mt-6 z-10 shrink-0">
         <span className="text-[11px] font-sans tracking-[0.25em] text-[#B08968] uppercase font-semibold">
           Undangan Spesial
         </span>
@@ -72,9 +72,9 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
       </div>
 
       {/* Center Content: Gunungan Wayang & Titles */}
-      <div className="my-auto py-4 flex flex-col items-center z-10 w-full">
-        <div className="mb-4">
-          <GununganWayang className="w-28 h-40 filter drop-shadow-md" />
+      <div className="my-auto py-2 sm:py-4 flex flex-col items-center z-10 w-full shrink-0">
+        <div className="mb-2 sm:mb-4">
+          <GununganWayang className="w-20 h-28 sm:w-28 sm:h-40 filter drop-shadow-md" />
         </div>
 
         <h1 className="font-serif text-2xl font-bold text-[#4A2E1B] tracking-wide leading-tight px-2">
@@ -92,7 +92,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
         <JasmineDivider className="my-3" />
 
         {/* Box Nama Tamu Dinamis */}
-        <div className="w-full max-w-[310px] bg-[#FAF6F0]/90 border border-[#B08968]/50 rounded-xl p-4 shadow-sm mt-2">
+        <div className="w-full max-w-[310px] bg-[#FAF6F0]/90 border border-[#B08968]/50 rounded-xl p-3 sm:p-4 shadow-sm mt-1.5 sm:mt-2">
           <p className="text-[11px] font-sans uppercase tracking-wider text-[#4A2E1B]/70">
             Kepada Yth. Ibu/Saudara/i:
           </p>
@@ -106,7 +106,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
       </div>
 
       {/* Bottom Button */}
-      <div className="mb-6 z-10 w-full max-w-[280px]">
+      <div className="mt-3 mb-2 sm:mb-6 z-10 w-full max-w-[280px] shrink-0">
         <button
           onClick={handleOpenInvitation}
           className="group relative w-full flex items-center justify-center gap-2.5 bg-[#4A2E1B] hover:bg-[#351F11] text-[#F5EFE6] px-6 py-3.5 rounded-full font-serif text-sm font-semibold tracking-wider shadow-lg shadow-[#4A2E1B]/30 hover:shadow-xl transition-all duration-300 active:scale-95 border border-[#D4AF37]/50"
@@ -130,7 +130,7 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
           className="fixed inset-0 z-50 flex items-center justify-center bg-[#1A0F08]/90 backdrop-blur-sm overflow-hidden"
         >
           {/* Main Mobile Screen Box */}
-          <div className="relative w-full max-w-[430px] h-full min-h-screen overflow-hidden flex shadow-2xl">
+          <div className="relative w-full max-w-[430px] h-full overflow-hidden flex shadow-2xl">
             {/* Sisi Kiri (Animasi Bergeser Membuka ke Kiri) */}
             <motion.div
               exit={{
