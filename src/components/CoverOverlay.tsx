@@ -103,20 +103,20 @@ export const CoverOverlay: React.FC<CoverOverlayProps> = ({ isOpen, onOpen, gues
             *Mohon maaf bila ada kesalahan penulisan nama & gelar
           </p>
         </div>
-      </div>
 
-      {/* Bottom Button */}
-      <div className="mt-2 mb-12 sm:mb-8 z-10 w-full max-w-[280px] shrink-0">
-        <button
-          onClick={handleOpenInvitation}
-          className="group relative w-full flex items-center justify-center gap-2.5 bg-[#4A2E1B] hover:bg-[#351F11] text-[#F5EFE6] px-6 py-3.5 rounded-full font-serif text-sm font-semibold tracking-wider shadow-lg shadow-[#4A2E1B]/30 hover:shadow-xl transition-all duration-300 active:scale-95 border border-[#D4AF37]/50"
-        >
-          <MailOpen className="w-4 h-4 text-[#E5C158] transition-transform group-hover:scale-110" />
-          <span>Buka Undangan</span>
-        </button>
-        <p className="text-[10px] font-sans text-[#4A2E1B]/60 mt-2">
-          Sentuh untuk membuka undangan
-        </p>
+        {/* Tombol Buka Undangan tepat di bawah box nama tamu */}
+        <div className="mt-5 z-10 w-full max-w-[280px]">
+          <button
+            onClick={handleOpenInvitation}
+            className="group relative w-full flex items-center justify-center gap-2.5 bg-[#4A2E1B] hover:bg-[#351F11] text-[#F5EFE6] px-6 py-3.5 rounded-full font-serif text-sm font-semibold tracking-wider shadow-lg shadow-[#4A2E1B]/30 hover:shadow-xl transition-all duration-300 active:scale-95 border border-[#D4AF37]/50"
+          >
+            <MailOpen className="w-4 h-4 text-[#E5C158] transition-transform group-hover:scale-110" />
+            <span>Buka Undangan</span>
+          </button>
+          <p className="text-[10px] font-sans text-[#4A2E1B]/60 mt-2">
+            Sentuh untuk membuka undangan
+          </p>
+        </div>
       </div>
     </div>
   );
